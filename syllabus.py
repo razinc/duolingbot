@@ -762,8 +762,8 @@ syllabus = {
         },
         {
             "english": "How much are these watermelons?",
-            "chinese": "这些西瓜多少钱.",
-            "pinyin": "Zhèxiē xīguā duōshǎo qián.",
+            "chinese": "这些西瓜多少钱?",
+            "pinyin": "Zhèxiē xīguā duōshǎo qián?",
         },
         {
             "english": "I want to buy some apples.",
